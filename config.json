@@ -1,0 +1,15 @@
+{
+  "operator": "hq-finance",
+  "pricing": {
+    "labor_per_gram": 12.0,
+    "brand_premium_rate": 0.08,
+    "tax_rate": 0.13,
+    "price_fluctuation_threshold": 0.03,
+    "weight_tolerance": 0.05
+  },
+  "stores": ["store-001", "store-002", "store-003"],
+  "data_dir": "./data",
+  "state_dir": "./state",
+  "output_dir": "./output",
+  "audit_log": "./state/audit.jsonl"
+}

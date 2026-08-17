@@ -1,0 +1,7 @@
+[
+  {"sku":"SKU-1001","store_id":"store-001","brand":"AuStar","category":"necklace","weight":18.5,"purity":"9999","cost_base":13000,"current_list_price":17800,"status":"in_stock"},
+  {"sku":"SKU-1002","store_id":"store-001","brand":"AuStar","category":"ring","weight":6.2,"purity":"9999","cost_base":4400,"current_list_price":6100,"status":"in_stock"},
+  {"sku":"SKU-2001","store_id":"store-002","brand":"GoldLeaf","category":"bracelet","weight":25.0,"purity":"999","cost_base":17500,"current_list_price":23900,"status":"in_stock"},
+  {"sku":"SKU-2002","store_id":"store-002","brand":"GoldLeaf","category":"pendant","weight":4.0,"purity":"999","cost_base":2900,"current_list_price":3900,"status":"in_stock"},
+  {"sku":"SKU-3001","store_id":"store-003","brand":"GoldLeaf","category":"earring","weight":3.5,"purity":"999","cost_base":2500,"current_list_price":3450,"status":"in_stock"}
+]

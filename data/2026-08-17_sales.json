@@ -1,0 +1,4 @@
+[
+  {"id":"S20260817-001","store_id":"store-001","sku":"SKU-1002","date":"2026-08-17","weight":6.2,"price":6180,"type":"sale"},
+  {"id":"T20260817-002","store_id":"store-002","sku":"SKU-2002","date":"2026-08-17","weight":4.0,"price":4000,"type":"trade_in","trade_in_credit":600,"credit_booked":true}
+]
