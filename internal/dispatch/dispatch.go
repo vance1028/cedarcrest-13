@@ -74,7 +74,7 @@ func (d *Dispatcher) Dispatch(ctx context.Context, date, storeID string, suggest
 		return sheet, task, fmt.Errorf("store %s: write sheet: %w", storeID, err)
 	}
 
-	if err := context.Background().Err(); err != nil {
+	if err := ctx.Err(); err != nil {
 		return sheet, task, fmt.Errorf("store %s: cancelled before task write: %w", storeID, err)
 	}
 
